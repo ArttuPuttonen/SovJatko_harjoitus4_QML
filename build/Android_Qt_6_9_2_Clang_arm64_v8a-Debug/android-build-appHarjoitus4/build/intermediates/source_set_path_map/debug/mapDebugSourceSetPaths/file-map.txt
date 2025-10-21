@@ -1,0 +1,16 @@
+org.qtproject.example.appHarjoitus4-annotation-experimental-1.4.1-0 /Users/arttuputtonen/.gradle/caches/8.12/transforms/069a9a438c5dc018f300b7fec8e6db3b/transformed/annotation-experimental-1.4.1/res
+org.qtproject.example.appHarjoitus4-tracing-1.2.0-1 /Users/arttuputtonen/.gradle/caches/8.12/transforms/40ab35f05645c03df0864921cec21236/transformed/tracing-1.2.0/res
+org.qtproject.example.appHarjoitus4-core-runtime-2.2.0-2 /Users/arttuputtonen/.gradle/caches/8.12/transforms/5c61a7fe28780313b8dfd1000b17457b/transformed/core-runtime-2.2.0/res
+org.qtproject.example.appHarjoitus4-startup-runtime-1.1.1-3 /Users/arttuputtonen/.gradle/caches/8.12/transforms/66ef5ded101de47073ce566a6d2e608d/transformed/startup-runtime-1.1.1/res
+org.qtproject.example.appHarjoitus4-core-viewtree-1.0.0-4 /Users/arttuputtonen/.gradle/caches/8.12/transforms/6dbf51755f6828c54a9a4fe74a6c5fef/transformed/core-viewtree-1.0.0/res
+org.qtproject.example.appHarjoitus4-lifecycle-runtime-2.6.2-5 /Users/arttuputtonen/.gradle/caches/8.12/transforms/97d804ade5479cbdee6d72a2d6093ca6/transformed/lifecycle-runtime-2.6.2/res
+org.qtproject.example.appHarjoitus4-profileinstaller-1.3.0-6 /Users/arttuputtonen/.gradle/caches/8.12/transforms/b69fddadd08775edbdbfcc16b1ca3b40/transformed/profileinstaller-1.3.0/res
+org.qtproject.example.appHarjoitus4-core-1.16.0-7 /Users/arttuputtonen/.gradle/caches/8.12/transforms/cd87e00273f71ab1b50eeca4d086fdcf/transformed/core-1.16.0/res
+org.qtproject.example.appHarjoitus4-pngs-8 /Users/arttuputtonen/Desktop/koodit/Sovellusohjelmoinnin_jatko/Harjoitus4/build/Android_Qt_6_9_2_Clang_arm64_v8a-Debug/android-build-appHarjoitus4/build/generated/res/pngs/debug
+org.qtproject.example.appHarjoitus4-resValues-9 /Users/arttuputtonen/Desktop/koodit/Sovellusohjelmoinnin_jatko/Harjoitus4/build/Android_Qt_6_9_2_Clang_arm64_v8a-Debug/android-build-appHarjoitus4/build/generated/res/resValues/debug
+org.qtproject.example.appHarjoitus4-packageDebugResources-10 /Users/arttuputtonen/Desktop/koodit/Sovellusohjelmoinnin_jatko/Harjoitus4/build/Android_Qt_6_9_2_Clang_arm64_v8a-Debug/android-build-appHarjoitus4/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+org.qtproject.example.appHarjoitus4-packageDebugResources-11 /Users/arttuputtonen/Desktop/koodit/Sovellusohjelmoinnin_jatko/Harjoitus4/build/Android_Qt_6_9_2_Clang_arm64_v8a-Debug/android-build-appHarjoitus4/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+org.qtproject.example.appHarjoitus4-debug-12 /Users/arttuputtonen/Desktop/koodit/Sovellusohjelmoinnin_jatko/Harjoitus4/build/Android_Qt_6_9_2_Clang_arm64_v8a-Debug/android-build-appHarjoitus4/build/intermediates/merged_res/debug/mergeDebugResources
+org.qtproject.example.appHarjoitus4-android-build-appHarjoitus4-13 /Users/arttuputtonen/Desktop/koodit/Sovellusohjelmoinnin_jatko/Harjoitus4/build/Android_Qt_6_9_2_Clang_arm64_v8a-Debug/android-build-appHarjoitus4/res
+org.qtproject.example.appHarjoitus4-debug-14 /Users/arttuputtonen/Desktop/koodit/Sovellusohjelmoinnin_jatko/Harjoitus4/build/Android_Qt_6_9_2_Clang_arm64_v8a-Debug/android-build-appHarjoitus4/src/debug/res
+org.qtproject.example.appHarjoitus4-java-15 /Users/arttuputtonen/Qt/6.9.2/android_arm64_v8a/src/android/java/res

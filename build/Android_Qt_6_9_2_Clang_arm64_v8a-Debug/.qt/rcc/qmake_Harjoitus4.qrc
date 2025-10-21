@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/Harjoitus4">
+    <file alias="qmldir">/Users/arttuputtonen/Desktop/koodit/Sovellusohjelmoinnin_jatko/Harjoitus4/build/Android_Qt_6_9_2_Clang_arm64_v8a-Debug/Harjoitus4/qmldir</file>
+  </qresource>
+</RCC>
+

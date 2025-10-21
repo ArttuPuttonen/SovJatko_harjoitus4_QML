@@ -1,0 +1,6 @@
+module Harjoitus4
+typeinfo appHarjoitus4.qmltypes
+prefer :/qt/qml/Harjoitus4/
+Main 1.0 Main.qml
+depends QtQuick
+

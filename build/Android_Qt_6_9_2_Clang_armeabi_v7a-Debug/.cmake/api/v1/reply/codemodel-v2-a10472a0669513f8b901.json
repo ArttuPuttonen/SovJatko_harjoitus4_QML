@@ -1,0 +1,286 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-37259780007a8e15b9eb.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Harjoitus4",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "_qt_internal_apk_dependencies::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-_qt_internal_apk_dependencies-Debug-ee4a9b6e521b4107e31f.json",
+					"name" : "_qt_internal_apk_dependencies",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "aab::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-aab-Debug-676800ca2dbfaef6c9a7.json",
+					"name" : "aab",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "aar::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-aar-Debug-4990beeba4e7049ecd69.json",
+					"name" : "aar",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-335531a08345906c185a.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-234b5bd10b6e584e9c26.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-8c02456bfc4fb138230f.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-eda061615b11d8686e04.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-334a2b09e0332d41213d.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "apk::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-apk-Debug-eb926e563dba1bb1d66a.json",
+					"name" : "apk",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "apk_all::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-apk_all-Debug-e24e7ddeebd7ca54164e.json",
+					"name" : "apk_all",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHarjoitus4::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHarjoitus4-Debug-1ba183fc020123f393db.json",
+					"name" : "appHarjoitus4",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHarjoitus4_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHarjoitus4_autogen-Debug-7549d915347b245c8da5.json",
+					"name" : "appHarjoitus4_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHarjoitus4_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHarjoitus4_autogen_timestamp_deps-Debug-79cdf1016206f1532f2f.json",
+					"name" : "appHarjoitus4_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHarjoitus4_copy_apk_dependencies::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHarjoitus4_copy_apk_dependencies-Debug-d75e2296d7746bdde083.json",
+					"name" : "appHarjoitus4_copy_apk_dependencies",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHarjoitus4_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHarjoitus4_copy_qml-Debug-9ffd7e68ef62819a1069.json",
+					"name" : "appHarjoitus4_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHarjoitus4_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHarjoitus4_copy_res-Debug-771b3571c6d5b4c355fa.json",
+					"name" : "appHarjoitus4_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHarjoitus4_make_aab::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHarjoitus4_make_aab-Debug-430e0fe34163942ccc26.json",
+					"name" : "appHarjoitus4_make_aab",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHarjoitus4_make_aar::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHarjoitus4_make_aar-Debug-c58b38ac07c3b11c69e0.json",
+					"name" : "appHarjoitus4_make_aar",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHarjoitus4_make_apk::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHarjoitus4_make_apk-Debug-1a3ee3a33ec1e4056c37.json",
+					"name" : "appHarjoitus4_make_apk",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHarjoitus4_prepare_apk_dir::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHarjoitus4_prepare_apk_dir-Debug-93068bfd7a4b4339a981.json",
+					"name" : "appHarjoitus4_prepare_apk_dir",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHarjoitus4_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHarjoitus4_qmllint-Debug-42732c68a12c3a4b1123.json",
+					"name" : "appHarjoitus4_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHarjoitus4_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHarjoitus4_qmllint_json-Debug-0ab2c67da00c0a007655.json",
+					"name" : "appHarjoitus4_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHarjoitus4_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHarjoitus4_qmllint_module-Debug-8c73ca01c54594c0854b.json",
+					"name" : "appHarjoitus4_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHarjoitus4_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHarjoitus4_qmltyperegistration-Debug-d84899804a9e15a5529a.json",
+					"name" : "appHarjoitus4_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_appHarjoitus4_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_appHarjoitus4_aotstats_target-Debug-bd55ee827af30d7bc41a.json",
+					"name" : "module_appHarjoitus4_aotstats_target",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "qt_internal_plugins::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-qt_internal_plugins-Debug-307af6dd101b6ec0b619.json",
+					"name" : "qt_internal_plugins",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/Users/arttuputtonen/Desktop/koodit/Sovellusohjelmoinnin_jatko/Harjoitus4/build/Android_Qt_6_9_2_Clang_armeabi_v7a-Debug",
+		"source" : "/Users/arttuputtonen/Desktop/koodit/Sovellusohjelmoinnin_jatko/Harjoitus4"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

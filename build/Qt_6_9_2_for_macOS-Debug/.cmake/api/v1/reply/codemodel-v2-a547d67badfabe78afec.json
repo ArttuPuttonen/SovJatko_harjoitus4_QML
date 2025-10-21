@@ -1,0 +1,196 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-3508ec48b9ece31084e8.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Harjoitus4",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-d139e35ab8d02f29ccb2.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-aa2e54491a3465c71ffe.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-863f92fb26b596ecb615.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-658c7d6dbd913e81d55f.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-a6460f5abaef0b0c0148.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHarjoitus4::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHarjoitus4-Debug-fa8b2788afa566214d53.json",
+					"name" : "appHarjoitus4",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHarjoitus4_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHarjoitus4_autogen-Debug-d7d49e87367a25df518e.json",
+					"name" : "appHarjoitus4_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHarjoitus4_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHarjoitus4_autogen_timestamp_deps-Debug-ce5dc696badb0212cbb9.json",
+					"name" : "appHarjoitus4_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHarjoitus4_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHarjoitus4_copy_qml-Debug-41fef3d87077cc790e3b.json",
+					"name" : "appHarjoitus4_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHarjoitus4_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHarjoitus4_copy_res-Debug-d86c8dbc335f0f761937.json",
+					"name" : "appHarjoitus4_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHarjoitus4_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHarjoitus4_qmlimportscan-Debug-410fceb09721b92d385a.json",
+					"name" : "appHarjoitus4_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHarjoitus4_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHarjoitus4_qmllint-Debug-8cef5e3e87048dccda35.json",
+					"name" : "appHarjoitus4_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHarjoitus4_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHarjoitus4_qmllint_json-Debug-a5a0e8abaa72d9618913.json",
+					"name" : "appHarjoitus4_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHarjoitus4_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHarjoitus4_qmllint_module-Debug-338e2d07fda21ccf436b.json",
+					"name" : "appHarjoitus4_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHarjoitus4_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHarjoitus4_qmltyperegistration-Debug-238268ef5934934cc2e5.json",
+					"name" : "appHarjoitus4_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_appHarjoitus4_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_appHarjoitus4_aotstats_target-Debug-3e82b7f6ec73b907764e.json",
+					"name" : "module_appHarjoitus4_aotstats_target",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/Users/arttuputtonen/Desktop/koodit/Sovellusohjelmoinnin_jatko/Harjoitus4/build/Qt_6_9_2_for_macOS-Debug",
+		"source" : "/Users/arttuputtonen/Desktop/koodit/Sovellusohjelmoinnin_jatko/Harjoitus4"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

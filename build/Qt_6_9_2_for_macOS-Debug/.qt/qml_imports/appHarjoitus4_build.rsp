@@ -1,0 +1,14 @@
+-rootPath
+/Users/arttuputtonen/Desktop/koodit/Sovellusohjelmoinnin_jatko/Harjoitus4
+-cmake-output
+-output-file
+/Users/arttuputtonen/Desktop/koodit/Sovellusohjelmoinnin_jatko/Harjoitus4/build/Qt_6_9_2_for_macOS-Debug/.qt/qml_imports/appHarjoitus4_build.cmake
+-importPath
+/Users/arttuputtonen/Desktop/koodit/Sovellusohjelmoinnin_jatko/Harjoitus4/build/Qt_6_9_2_for_macOS-Debug/Harjoitus4
+-importPath
+/Users/arttuputtonen/Desktop/koodit/Sovellusohjelmoinnin_jatko/Harjoitus4/build/Qt_6_9_2_for_macOS-Debug
+-importPath
+/Users/arttuputtonen/Qt/6.9.2/macos/qml
+-qrcFiles
+/Users/arttuputtonen/Desktop/koodit/Sovellusohjelmoinnin_jatko/Harjoitus4/build/Qt_6_9_2_for_macOS-Debug/.qt/rcc/qmake_Harjoitus4.qrc
+/Users/arttuputtonen/Desktop/koodit/Sovellusohjelmoinnin_jatko/Harjoitus4/build/Qt_6_9_2_for_macOS-Debug/.qt/rcc/appHarjoitus4_raw_qml_0.qrc

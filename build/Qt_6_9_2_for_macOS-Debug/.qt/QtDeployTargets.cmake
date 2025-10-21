@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_appHarjoitus4_FILE /Users/arttuputtonen/Desktop/koodit/Sovellusohjelmoinnin_jatko/Harjoitus4/build/Qt_6_9_2_for_macOS-Debug/appHarjoitus4.app/Contents/MacOS/appHarjoitus4)
+set(__QT_DEPLOY_TARGET_appHarjoitus4_TYPE EXECUTABLE)

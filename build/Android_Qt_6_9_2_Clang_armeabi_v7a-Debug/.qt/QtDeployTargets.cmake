@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_appHarjoitus4_FILE /Users/arttuputtonen/Desktop/koodit/Sovellusohjelmoinnin_jatko/Harjoitus4/build/Android_Qt_6_9_2_Clang_armeabi_v7a-Debug/libappHarjoitus4_armeabi-v7a.so)
+set(__QT_DEPLOY_TARGET_appHarjoitus4_TYPE MODULE_LIBRARY)
